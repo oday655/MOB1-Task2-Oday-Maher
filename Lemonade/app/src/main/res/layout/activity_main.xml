@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="?attr/colorSurface">
+
+    <ImageButton
+        android:id="@+id/lemonImage"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:background="?attr/selectableItemBackground"
+        android:src="@drawable/lemon_tree"
+        android:scaleType="fitCenter"
+        android:padding="16dp"
+        android:contentDescription="Lemon tree" />
+
+    <TextView
+        android:id="@+id/instructionText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:text="Tap the lemon tree to select a lemon"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="18sp" />
+
+</LinearLayout>
