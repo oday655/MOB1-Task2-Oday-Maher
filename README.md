@@ -9,13 +9,27 @@ Mobile Application Programming
 
 ## Applications
 
-### 1. Dice Roller App
+| Application | Description | Source Code |
+|---|---|---|
+| Dice Roller | Random dice rolling from 1 to 6 | [View](./DiceRoller) |
+| Lemonade | Interactive four-stage lemonade application | [View](./Lemonade) |
+| Tip Calculator | Automatic tip calculation with rounding | [View](./TipCalculator) |
+| Affirmations | Scrollable list of motivational cards | [View](./Affirmations) |
+| Courses List | Two-column grid of course cards | [View](./CoursesList) |
 
-A simple Android application developed using Java and XML.
+## Technologies
+- Java
+- XML
+- Android Studio
+- RecyclerView
+- Material Design
 
-Features:
-- Random dice numbers from 1 to 6.
-- Roll button.
-- Light Mode and Dark Mode.
+## Features
+- Light Mode
+- Dark Mode
+- Interactive Android interfaces
 
-[Source Code](./DiceRoller)
+## How to Run
+1. Download or clone the repository.
+2. Open the desired application folder in Android Studio.
+3. Sync Gradle and run the application.
